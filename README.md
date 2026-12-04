@@ -2,7 +2,7 @@
 
 A personal recipe collection, originally published at [Le Plat Principal](https://sites.google.com/site/leplatprincipal/home), mirrored here as Markdown.
 
-64 recipes across 15 categories. Each category is a folder under [Recipes/](Recipes), and each recipe is a single Markdown file inside it.
+65 recipes across 15 categories. Each category is a folder under [Recipes/](Recipes), and each recipe is a single Markdown file inside it.
 
 ## Categories
 
@@ -108,6 +108,7 @@ A personal recipe collection, originally published at [Le Plat Principal](https:
 ### [Thai](Recipes/Thai)
 
 - [Pad Thai Sauce](Recipes/Thai/Pad%20Thai%20Sauce.md)
+- [Swimming Rama Peanut Sauce](Recipes/Thai/Swimming%20Rama%20Peanut%20Sauce.md)
 - [Thai Basil Chicken Fried Rice](Recipes/Thai/Thai%20Basil%20Chicken%20Fried%20Rice.md)
 - [Thai Larb Gai](Recipes/Thai/Thai%20Larb%20Gai.md)
 

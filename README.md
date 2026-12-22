@@ -2,7 +2,7 @@
 
 A personal recipe collection, originally published at [Le Plat Principal](https://sites.google.com/site/leplatprincipal/home), mirrored here as Markdown.
 
-65 recipes across 15 categories. Each category is a folder under [Recipes/](Recipes), and each recipe is a single Markdown file inside it.
+66 recipes across 15 categories. Each category is a folder under [Recipes/](Recipes), and each recipe is a single Markdown file inside it.
 
 ## Categories
 
@@ -60,6 +60,7 @@ A personal recipe collection, originally published at [Le Plat Principal](https:
 
 ### [Indian Recipes](Recipes/Indian%20Recipes)
 
+- [Aloo Masala (Potato Masala Recipe)](Recipes/Indian%20Recipes/Aloo%20Masala%20%28Potato%20Masala%20Recipe%29.md)
 - [Aloo Patta Gobhi Sabzi (Potato Cabbage Stir Fry)](Recipes/Indian%20Recipes/Aloo%20Patta%20Gobhi%20Sabzi%20%28Potato%20Cabbage%20Stir%20Fry%29.md)
 - [Beetroot Poriyal (Beet Curry)](Recipes/Indian%20Recipes/Beetroot%20Poriyal%20%28Beet%20Curry%29.md)
 - [Butter Chicken](Recipes/Indian%20Recipes/Butter%20Chicken.md)

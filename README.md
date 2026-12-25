@@ -2,7 +2,7 @@
 
 A personal recipe collection, originally published at [Le Plat Principal](https://sites.google.com/site/leplatprincipal/home), mirrored here as Markdown.
 
-66 recipes across 15 categories. Each category is a folder under [Recipes/](Recipes), and each recipe is a single Markdown file inside it.
+67 recipes across 15 categories. Each category is a folder under [Recipes/](Recipes), and each recipe is a single Markdown file inside it.
 
 ## Categories
 
@@ -99,6 +99,7 @@ A personal recipe collection, originally published at [Le Plat Principal](https:
 - [Arroz con Camarones](Recipes/Mexican/Arroz%20con%20Camarones.md)
 - [Casa Que Pasa Potato Burrito Sauce](Recipes/Mexican/Casa%20Que%20Pasa%20Potato%20Burrito%20Sauce.md)
 - [Casa Que Pasa Potatoe Vinegar](Recipes/Mexican/Casa%20Que%20Pasa%20Potatoe%20Vinegar.md)
+- [Enchiladas](Recipes/Mexican/Enchiladas.md)
 - [Flour Tortillas](Recipes/Mexican/Flour%20Tortillas.md)
 - [Tortilla Soup](Recipes/Mexican/Tortilla%20Soup.md)
 

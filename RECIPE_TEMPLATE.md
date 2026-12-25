@@ -43,6 +43,9 @@
   instead of abbreviating them ("tsp", "tbsp", "tbs", "Tb", etc.) — this is
   more accessible for readers with dyslexia. Use the singular form when the
   quantity is 1 or a fraction less than 1, and the plural form otherwise.
+
+  List ingredients in the order they're first used in Directions below,
+  not grouped by type or category.
 -->
 
 - 1 teaspoon ingredient one
